@@ -1,0 +1,5 @@
+{
+  "name": "Jadwal Penggunaan Gedung Gereja",
+  "description": "A smart church facility management system featuring an interactive calendar, automatic conflict detection, and an AI assistant for schedule queries.",
+  "requestFramePermissions": []
+}
